@@ -1,0 +1,2 @@
+# Smart-City-Municipal-Water-Scarcity-Infrastructure-Risk-Engine
+Developed a Smart City Municipal Water Scarcity &amp; Infrastructure Risk Engine to identify areas at risk of water shortages and infrastructure failures using historical water supply data and environmental factors. The system analyzes parameters such as rainfall, water consumption, pipeline condition, reservoir levels, and population demand 
